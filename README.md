@@ -98,3 +98,9 @@ You can also press `F5` in VS Code and pick a device (emulator, phone, Chrome or
 ## Credits
 
 Recipe data and images are provided by [TheMealDB](https://www.themealdb.com).
+
+## Sreenshots
+
+![alt text](<screenshots/Screenshot 2026-12-22 203855.png>)
+![alt text](<screenshots/Screenshot 2026-12-22 203943.png>)
+![alt text](<screenshots/Screenshot 2026-12-22 204021.png>)
