@@ -62,11 +62,29 @@ class _MealDetailScreenState extends State<MealDetailScreen> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Image.network(
-                  meal.thumb,
-                  width: double.infinity,
-                  height: 260,
-                  fit: BoxFit.cover,
-                ),
+  meal.thumb,
+  width: double.infinity,
+  height: 260,
+  fit: BoxFit.cover,
+  loadingBuilder: (context, child, progress) {
+    if (progress == null) return child;
+
+    return const SizedBox(
+      height: 260,
+      child: Center(
+        child: CircularProgressIndicator(),
+      ),
+    );
+  },
+  errorBuilder: (context, error, stackTrace) {
+    return const SizedBox(
+      height: 260,
+      child: Center(
+        child: Icon(Icons.restaurant, size: 60),
+      ),
+    );
+  },
+),
                 Padding(
                   padding: const EdgeInsets.all(16),
                   child: Column(

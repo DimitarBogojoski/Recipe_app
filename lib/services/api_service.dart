@@ -9,13 +9,19 @@ import '../models/meal_detail.dart';
 class ApiService {
   static const String _base = 'https://www.themealdb.com/api/json/v1/1';
 
-  Future<Map<String, dynamic>> _get(String path) async {
-    final res = await http.get(Uri.parse('$_base/$path'));
-    if (res.statusCode != 200) {
-      throw Exception('Грешка при вчитување (${res.statusCode})');
-    }
-    return json.decode(res.body) as Map<String, dynamic>;
+Future<Map<String, dynamic>> _get(String path) async {
+  final res = await http
+      .get(Uri.parse('$_base/$path'))
+      .timeout(const Duration(seconds: 15));
+
+  if (res.statusCode != 200) {
+    throw Exception(
+      'Грешка при вчитување (${res.statusCode})',
+    );
   }
+
+  return json.decode(res.body) as Map<String, dynamic>;
+}
 
   Future<List<Category>> getCategories() async {
     final data = await _get('categories.php');

@@ -6,6 +6,8 @@ import '../widgets/category_card.dart';
 import '../widgets/search_field.dart';
 import 'meals_screen.dart';
 import './meals_detail_screen.dart';
+import '../services/favorites_service.dart';
+import 'favorites_screen.dart';
 
 class CategoriesScreen extends StatefulWidget {
   const CategoriesScreen({super.key});
@@ -57,6 +59,14 @@ class _CategoriesScreenState extends State<CategoriesScreen> {
       appBar: AppBar(
         title: const Text('Категории'),
         actions: [
+          IconButton(
+            tooltip: 'Омилени',
+            icon: const Icon(Icons.favorite),
+            onPressed: () => Navigator.push(
+              context,
+              MaterialPageRoute(builder: (_) => const FavoritesScreen()),
+            ),
+          ),
           IconButton(
             tooltip: 'Рандом рецепт',
             icon: const Icon(Icons.casino),

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "380443223555",
+    "project_id": "recepi-app-225104",
+    "storage_bucket": "recepi-app-225104.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:380443223555:android:c05bda4ebe9639a6b59036",
+        "android_client_info": {
+          "package_name": "com.example.recipe_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5y53uQl6n1GIkIknBXy1dq4NmKcKUklU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

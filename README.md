@@ -104,3 +104,6 @@ Recipe data and images are provided by [TheMealDB](https://www.themealdb.com).
 ![alt text](<screenshots/Screenshot 2026-12-22 203855.png>)
 ![alt text](<screenshots/Screenshot 2026-12-22 203943.png>)
 ![alt text](<screenshots/Screenshot 2026-12-22 204021.png>)
+![alt text](<screenshots/Screenshot 2026-12-29 170326.png>)
+![alt text](<screenshots/Screenshot 2026-12-29 170402.png>)
+![alt text](<screenshots/Screenshot 2026-12-29 170428.png>)
